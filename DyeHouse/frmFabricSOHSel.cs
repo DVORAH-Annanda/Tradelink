@@ -86,10 +86,6 @@ namespace DyeHouse
                     return;
                 }
 
-                if (rbStandard.Checked)
-                    repOps.FabricType = true;
-
-
                 repOps.FabricStoreSelected = (int)cmboWhseStore.SelectedValue;
 
                 if (cmboReportOptions.SelectedValue != null)
@@ -103,10 +99,7 @@ namespace DyeHouse
 
                 repOps.ShowIndvidualNo = false;
 
-                if (rbStandard.Checked)
-                    repOps.FabricType = (bool)rbStandard.Checked;
-                else
-                    repOps.FabricType = (bool)rbBoughtIn.Checked;
+                repOps.FabricType = rbStandard.Checked;
 
                 repOps.FabPendingNotSoldNotDelivered = rbPenNotSoldNotDeliv.Checked;
                 repOps.FabPendingSoldNotDelivered = rbPenSoldNotDeliv.Checked;

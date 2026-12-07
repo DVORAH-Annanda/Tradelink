@@ -3800,6 +3800,8 @@ namespace DyeHouse
                                      select T1).ToList();
                     }
 
+                    //_repOps.FabricType = rbStandard.Checked;
+
                     //=================================================================
                     // First Group into Store
                     // This is due to the likelyhood that one particlar batch may have pieces that are rejected as an example
