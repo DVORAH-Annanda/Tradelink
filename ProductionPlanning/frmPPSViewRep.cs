@@ -176,7 +176,7 @@ namespace ProductionPlanning
                 //------------------------------------------------------------------
                 // Set the PrimaryKeys property to the array.
                 //------------------------------------------------------------------
-                dt.PrimaryKey = keys;
+                //dt.PrimaryKey = keys;
 
                 //--------------------------------------------------------------------
                 // Add the balance of the columns 
